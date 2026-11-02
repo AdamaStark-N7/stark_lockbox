@@ -1,4 +1,4 @@
-if not lib.checkDependency('ox_lib', '3.40.0', true) then return end
+if not lib.checkDependency('ox_lib', '3.42.0', true) then return end
 
 local Config = require 'shared.config'
 
@@ -10,8 +10,6 @@ Framework = nil
 
 if GetResourceState('es_extended') == 'started' then
     Framework = 'ESX'
-elseif GetResourceState('qb-core') == 'started' and GetResourceState('qbx_core') ~= 'started' then
-    Framework = 'qb'
 elseif GetResourceState('qbx_core') == 'started' then
     Framework = 'qbx'
 else
