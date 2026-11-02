@@ -10,7 +10,7 @@ name 'stark_lockbox'
 
 author 'Adama Stark'
 
-version '5.1.0'
+version '6.0.0'
 
 repository 'https://github.com/AdamaStark-N7/stark_lockbox'
 
