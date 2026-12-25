@@ -71,6 +71,8 @@ Stark Lockbox is a resource that allows both LEO & EMS to utilize a locking stor
 
 - For Ox Inventory only, the script now features a configurable option to allow both LEOs and EMS to keep what is currently stored in their vehicle lockboxes. Previously after a server restart, the lockbox inventory would be wiped for purposes of roleplay realism. Now the option to clear the inventory is configurable by the server owner to allow both LEOs and EMS to keep what is stored in their vehicle lockboxes. This is useful for servers that allow both LEOs and EMS to own their own emergency vehicles, while the previous option was for emergency vehicles that were spawned server side, but they were not owned by the player.
 
+- The QBCore framework is no longer supported by this resource following the shutdown of QB by Kakarot. It is recommended to use the Qbox framework instead. This resource may support Kora down the road, QBCore 2.0, but that is not guaranteed.
+
 # Coming Soon
 
 1. Wasabi Scripts Complete UI Kit Support
